@@ -1,0 +1,22 @@
+receipt_id,payer_name,amount,currency,payment_date,remittance_ref,bank_ref,best_match_score,reason,invoice_id,client_name,amount_eur,invoice_date,due_date,policy_ref
+RCP-UNK-01,Unknown Payer 1,3535.96,EUR,2024-04-11,,BANK-UNK-217308,0.0,Below confidence threshold — manual review required,,,,,,
+RCP-UNK-02,Unknown Payer 2,786.9,EUR,2024-07-07,,BANK-UNK-256294,0.0,Below confidence threshold — manual review required,,,,,,
+RCP-UNK-03,Unknown Payer 3,4455.6,EUR,2024-05-27,,BANK-UNK-710805,0.17,Below confidence threshold — manual review required,,,,,,
+RCP-UNK-04,Unknown Payer 4,4509.7,EUR,2024-06-04,,BANK-UNK-233636,0.43,Below confidence threshold — manual review required,,,,,,
+RCP-UNK-05,Unknown Payer 5,526.27,EUR,2024-05-26,,BANK-UNK-934794,0.0,Below confidence threshold — manual review required,,,,,,
+RCP-UNK-06,Unknown Payer 6,7783.13,EUR,2024-04-15,,BANK-UNK-475190,0.54,Below confidence threshold — manual review required,,,,,,
+RCP-UNK-07,Unknown Payer 7,1838.6,EUR,2024-05-11,,BANK-UNK-799330,0.0,Below confidence threshold — manual review required,,,,,,
+RCP-UNK-08,Unknown Payer 8,1001.79,EUR,2024-07-18,,BANK-UNK-687080,0.0,Below confidence threshold — manual review required,,,,,,
+,,,USD,,,,0.0,No receipt found — outstanding invoice,INV-2024-0006,Apex Distributors,9348.28,2024-06-15,2024-07-15,POL-81426
+,,,EUR,,,,0.0,No receipt found — outstanding invoice,INV-2024-0010,Meridian Insurance,5048.36,2024-04-07,2024-05-07,POL-57052
+,,,EUR,,,,0.0,No receipt found — outstanding invoice,INV-2024-0012,Nexus Brokers Ltd,32973.06,2024-05-17,2024-06-16,POL-59615
+,,,USD,,,,0.0,No receipt found — outstanding invoice,INV-2024-0013,Summit Financial,4006.61,2024-03-16,2024-04-15,POL-91070
+,,,USD,,,,0.0,No receipt found — outstanding invoice,INV-2024-0020,Prism Analytics Ltd,27606.33,2024-02-13,2024-03-14,POL-42087
+,,,GBP,,,,0.0,No receipt found — outstanding invoice,INV-2024-0021,Vantage Logistics Ltd,7771.41,2024-04-07,2024-05-07,POL-93886
+,,,EUR,,,,0.0,No receipt found — outstanding invoice,INV-2024-0023,Helix Manufacturing PLC,38006.91,2024-01-15,2024-02-14,POL-14207
+,,,GBP,,,,0.0,No receipt found — outstanding invoice,INV-2024-0026,Apex Distributors,9961.88,2024-05-07,2024-06-06,POL-94259
+,,,EUR,,,,0.0,No receipt found — outstanding invoice,INV-2024-0031,Stratos Partners,4545.47,2024-01-13,2024-02-12,POL-30033
+,,,USD,,,,0.0,No receipt found — outstanding invoice,INV-2024-0035,Vertex Corp,32572.12,2024-06-23,2024-07-23,POL-44973
+,,,EUR,,,,0.0,No receipt found — outstanding invoice,INV-2024-0037,Fusion Media,19847.05,2024-04-26,2024-05-26,POL-44522
+,,,GBP,,,,0.0,No receipt found — outstanding invoice,INV-2024-0040,Prism Analytics Ltd,27599.17,2024-02-09,2024-03-10,POL-31174
+,,,USD,,,,0.0,No receipt found — outstanding invoice,INV-2024-0046,Apex Distributors,6213.42,2024-05-01,2024-05-31,POL-31643

@@ -1,0 +1,12 @@
+{
+  "run_timestamp": "2026-05-03T11:47:58.655339",
+  "total_receipts": 45,
+  "total_invoices": 50,
+  "matched_total": 37,
+  "matched_rule_based": 35,
+  "matched_ml": 2,
+  "exception_count": 21,
+  "match_rate_pct": 82.22,
+  "total_value_matched_eur": 905730.35,
+  "confidence_threshold": 0.72
+}

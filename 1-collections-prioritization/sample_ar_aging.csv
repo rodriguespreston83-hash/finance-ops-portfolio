@@ -1,0 +1,21 @@
+invoice_id,account_name,amount_eur,currency,days_overdue,invoice_date,last_contact_days_ago,dispute_flag,contact_email,region
+INV-2024-0001,Vantage Logistics Ltd,2155.58,EUR,30,2026-03-04,15,False,finance@vantagelogis.com,NL
+INV-2024-0002,Orion Retail Group,37477.11,USD,30,2026-03-04,6,False,finance@orionretailg.com,FR
+INV-2024-0003,Helix Manufacturing,2415.01,USD,12,2026-03-22,33,True,finance@helixmanufac.com,UK
+INV-2024-0004,Pinnacle Consulting,11577.0,GBP,45,2026-02-17,35,False,finance@pinnaclecons.com,IE
+INV-2024-0005,Crest Media Ltd,32738.2,EUR,35,2026-02-27,1,False,finance@crestmedialt.com,NL
+INV-2024-0006,Apex Distributors,19241.58,GBP,20,2026-03-14,49,True,finance@apexdistribu.com,UK
+INV-2024-0007,Solaris Tech,21392.06,USD,18,2026-03-16,23,False,finance@solaristech.com,DE
+INV-2024-0008,BluePeak Solutions,40351.46,GBP,12,2026-03-22,60,False,finance@bluepeaksolu.com,UK
+INV-2024-0009,Kinetic Group,16690.26,GBP,45,2026-02-17,57,False,finance@kineticgroup.com,ES
+INV-2024-0010,Meridian Insurance,38987.79,GBP,61,2026-02-01,15,True,finance@meridianinsu.com,UK
+INV-2024-0011,Stratos Partners,47763.41,USD,74,2026-01-19,30,False,finance@stratospartn.com,DE
+INV-2024-0012,Nexus Brokers,20863.81,USD,58,2026-02-04,18,True,finance@nexusbrokers.com,NL
+INV-2024-0013,Summit Financial,33814.9,EUR,18,2026-03-16,47,True,finance@summitfinanc.com,IE
+INV-2024-0014,Catalyst Holdings,21366.48,USD,35,2026-02-27,41,False,finance@catalysthold.com,ES
+INV-2024-0015,Vertex Corp,37906.09,EUR,74,2026-01-19,50,False,finance@vertexcorp.com,IE
+INV-2024-0016,Argon Enterprises,44433.48,EUR,12,2026-03-22,5,False,finance@argonenterpr.com,ES
+INV-2024-0017,Fusion Media,12324.36,USD,105,2025-12-19,57,False,finance@fusionmedia.com,FR
+INV-2024-0018,Delta Freight,15156.51,USD,45,2026-02-17,36,True,finance@deltafreight.com,DE
+INV-2024-0019,Cobalt Systems,24021.11,EUR,30,2026-03-04,24,False,finance@cobaltsystem.com,IE
+INV-2024-0020,Prism Analytics,27548.56,EUR,90,2026-01-03,56,False,finance@prismanalyti.com,IE
